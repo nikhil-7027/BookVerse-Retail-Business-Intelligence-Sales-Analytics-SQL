@@ -14,8 +14,7 @@ BookVerse-SQL-Project/
 ├── screenshots/
 │
 ├── README.md
-│
-└── BookVerse_Project_Report.pdf
+
 ```
 
 ## 1. Project Overview
