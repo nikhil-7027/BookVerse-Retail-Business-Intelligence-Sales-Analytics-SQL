@@ -11,8 +11,6 @@ BookVerse-SQL-Project/
 │   ├── 03_basic_exploration.sql
 │   └── 04_business_analysis.sql
 │
-├── screenshots/
-│
 ├── README.md
 
 ```
