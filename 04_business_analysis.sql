@@ -235,22 +235,7 @@ GROUP BY
 ORDER BY
     Total_Revenue DESC;
 
--- 6. SALES PERFORMANCE BY CITY
 
-SELECT
-    c.Country,
-    c.City,
-    COUNT(o.Order_ID) AS Total_Orders,
-    SUM(o.Quantity) AS Total_Quantity_Sold,
-    SUM(o.Total_Amount) AS Total_Revenue
-FROM Customers c
-JOIN Orders o
-    ON c.Customer_ID = o.Customer_ID
-GROUP BY
-    c.Country,
-    c.City
-ORDER BY
-    Total_Revenue DESC;
 
 -- 7. CUSTOMERS PURCHASING ACROSS MULTIPLE GENRES
 
