@@ -1,5 +1,23 @@
 # BookVerse – Retail Business Intelligence & Sales Analytics Using SQL
 
+## Project Folder Structure
+
+```text
+BookVerse-SQL-Project/
+│
+├── sql/
+│   ├── 01_database_setup.sql
+│   ├── 02_data_validation.sql
+│   ├── 03_basic_exploration.sql
+│   └── 04_business_analysis.sql
+│
+├── screenshots/
+│
+├── README.md
+│
+└── BookVerse_Project_Report.pdf
+```
+
 ## 1. Project Overview
 BookVerse is a SQL-based retail business analytics project focused on analysing book sales, customer purchasing behaviour, product performance, and inventory management.
 
